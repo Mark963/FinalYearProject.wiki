@@ -7,6 +7,7 @@ This single page application is used for finding out what sort of model a manufa
 ![](https://github.com/Mark963/FinalYearProject/blob/master/buttons.PNG?raw=true)
 
 Use these to display a manfacature's model they have created along with some infomation about the manfacature.
+![](https://github.com/Mark963/FinalYearProject/blob/master/button%20clicked.PNG?raw=true)
 
 In the index.html script section, you can see jquery calling in html files when a button on the left is clicked.
 
