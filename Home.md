@@ -24,4 +24,5 @@ I use the app.post method to display a message. Here we can see my code in the i
 ![](https://github.com/Mark963/FinalYearProject/blob/master/postindex.PNG?raw=true)
 
 Here then we see the code in my main.js file. Basically it is writing text to the console and is displaying in a pop up "The best car is a " and whatever the make and model are defined as.
+
 ![](https://github.com/Mark963/FinalYearProject/blob/master/post.PNG?raw=true)
